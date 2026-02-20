@@ -1,0 +1,60 @@
+2026/02/20 10:42:14 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
+2026/02/20 10:42:58 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
+2026/02/20 10:42:59 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
+2026/02/20 10:43:00 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
+2026/02/20 10:43:02 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
+2026/02/20 10:44:36 [error] [php] Function get_magic_quotes_gpc() is deprecated (/Users/sagaranumala/Documents/Test/yii/framework/web/CHttpRequest.php:130)
+Stack trace:
+#0 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(522): CWebApplication->getComponent()
+#1 /Users/sagaranumala/Documents/Test/yii/framework/web/CWebApplication.php(545): CWebApplication->getRequest()
+#2 /Users/sagaranumala/Documents/Test/yii/framework/base/CApplication.php(170): CWebApplication->init()
+#3 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(125): CWebApplication->__construct()
+#4 /Users/sagaranumala/Documents/Test/yii/framework/YiiBase.php(98): createApplication()
+#5 /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php(13): createWebApplication()
+REQUEST_URI=/
+in /Users/sagaranumala/Documents/Test/expense-tracker/app/index.php (13)
